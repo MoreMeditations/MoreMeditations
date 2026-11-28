@@ -8,7 +8,7 @@ I'm Chris: a designer, artist, and music-obsessed YouTuber based out of the Sout
 - 💬 If you have any questions, feel free to DM me on <a href="https://www.instagram.com/moremeditations">Instagram</a>, <a href="https://www.reddit.com/r/MoreMeditations/">reddit</a>, or comment on one of my videos.
 <h3>🔀 Guides</h3>
   <ul>
-  <li><a href="https://github.com/MoreMeditations/prog-metal">The Beginner's Guide to Progressive Metal</a></li>
+  <li><a href="https://moremeditations.github.io/prog-metal/">The Beginner's Guide to Progressive Metal</a></li>
 </ul>
 <h3>🎥 Video Essays</h3>
   <ul>
